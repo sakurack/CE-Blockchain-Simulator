@@ -1,0 +1,65 @@
+# 编译输出
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go 工作空间文件
+go.work
+
+# 依赖目录
+vendor/
+
+# 测试覆盖率文件
+*.coverprofile
+coverage.txt
+coverage.html
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
+
+# 运行时生成的文件和目录
+carbon_messages/*.json
+carbon_simulation_output/
+simulation_output/
+carbon_credit_system/
+*.csv
+!selectedTxs_300K.csv
+
+# 数据分析输出
+carbon_emission_analysis/*.csv
+carbon_emission_analysis/*.txt
+carbon_emission_analysis/*.png
+!carbon_emission_analysis/*.py
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# 备份文件
+*.bak
+*.backup
